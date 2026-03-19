@@ -1,0 +1,18 @@
+[
+  {
+    "title": "tarea1",
+    "description": "",
+    "completed": false,
+    "id": "fc77ebb3-8ee1-49ff-8c2c-8a41752eacb1",
+    "created_at": "2026-03-19T17:04:16.365859Z",
+    "updated_at": "2026-03-19T17:04:16.365859Z"
+  },
+  {
+    "title": "tarea2",
+    "description": "",
+    "completed": false,
+    "id": "3636169e-e468-446b-b37e-7a2b765d8f04",
+    "created_at": "2026-03-19T17:04:24.148442Z",
+    "updated_at": "2026-03-19T17:04:24.148442Z"
+  }
+]
